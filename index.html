@@ -25,6 +25,11 @@ Files:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Van Travel Business LLC</title>
+  <!-- Meta description for SEO -->
+  <meta name="description" content="Van Travel Business LLC — Trusted travel & immigration services: visa consulting, international student recruitment, flight bookings, accommodation, and 24/7 support.">
+  <!-- Favicon / site logo shown in browser tab/address bar -->
+  <link rel="icon" href="assets/images/logo.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/logo.png">
   <link rel="stylesheet" href="assets/styles.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-GY7m8bQ2m3YvYQZs0b6g+q2XQ5nQG3uF2k8iF0x6Zgk6QW0tNfQwV0KkQ6j1j2r0o7JYp1YfJ9cY6s5lY3K5NQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -42,7 +47,7 @@ Files:
   <!-- Nav -->
   <header class="navbar">
     <div class="container nav-inner">
-      <div class="brand">Van Travel Business</div>
+      <div class="brand"><img src="assets/images/logo.png" alt="Van Travel Business logo" class="brand-logo">Van Travel Business</div>
       <button class="nav-toggle" aria-label="Open menu">
         <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect y="6" width="28" height="2.5" rx="1.25" fill="#000"/>
@@ -51,11 +56,11 @@ Files:
         </svg>
       </button>
       <nav class="nav-links">
-        <a href="#">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#services">Services</a>
-        <a href="index.php#blog">Blog</a>
-        <a href="#contact">Contact</a>
+        <a href="#" data-aos="fade-down" data-aos-delay="40">Home</a>
+        <a href="#about" data-aos="fade-down" data-aos-delay="80">About Us</a>
+        <a href="#services" data-aos="fade-down" data-aos-delay="120">Services</a>
+        <a href="index.php#blog" data-aos="fade-down" data-aos-delay="160">Blog</a>
+        <a href="#contact" data-aos="fade-down" data-aos-delay="200">Contact</a>
         <div class="dropdown">
           <button class="cta dropdown-btn" aria-expanded="false" id="getQuoteBtn">Get a Quote ▾</button>
           <ul class="dropdown-menu" id="getQuoteMenu" aria-labelledby="getQuoteBtn">
@@ -75,17 +80,27 @@ Files:
     <div style="position:absolute; left:0; top:0; right:0; bottom:0; background:rgba(11,74,111,0.15); z-index:1;"></div>
     <div class="container hero-inner" style="position:relative; z-index:2; padding-top:48px; padding-bottom:48px;">
       <div class="hero-text">
-        <h1 style="color:#fff;">Your trusted global travel partner.</h1>
-        <p style="color:rgba(255,255,255,0.95);">We simplify international journeys for professionals, families, and students. From flights and accommodation to visa guidance and arrivals support, we provide end-to-end assistance so you can focus on what matters most.</p>
+        <h1 data-aos="fade-up" data-aos-duration="900" style="color:#fff;">Your trusted global travel partner.</h1>
+        <p data-aos="fade-up" data-aos-duration="900" data-aos-delay="120" style="color:rgba(255,255,255,0.95);">We simplify international journeys for professionals, families, and students. From flights and accommodation to visa guidance and arrivals support, we provide end-to-end assistance so you can focus on what matters most.</p>
         <div class="hero-buttons">
-          <a class="btn" href="#services">Explore Services</a>
-          <a class="btn ghost" href="#contact">Contact Us</a>
-          <a class="btn orange" href="#contact">Get a Quote</a>
+          <a class="btn" data-aos="zoom-in" data-aos-delay="220" href="#services">Explore Services</a>
+          <a class="btn ghost" data-aos="zoom-in" data-aos-delay="260" href="#contact">Contact Us</a>
+          <div class="hero-quote" data-aos="zoom-in" data-aos-delay="300">
+            <button class="btn orange" id="heroGetQuoteBtn" aria-expanded="false">Get a Quote ▾</button>
+            <ul class="dropdown-menu hero-dropdown-menu" id="heroQuoteMenu" aria-labelledby="heroGetQuoteBtn">
+              <li><a href="https://forms.zohopublic.com/vantravelbusiness/form/CounselingIntakeForm/formperma/aAFf7yVig7_h5Y3JfLysPk1X0Jdl-NVUt2Og_OOJCdM">Visa Application</a></li>
+              <li><a href="https://forms.zohopublic.com/vantravelbusiness/form/CounselingIntakeForm1/formperma/rTTRmpDG7aajI3ku-1iLJ0_nOQYjcXEheR-fc09-YIc">Express Entry Eligibility</a></li>
+              <li><a href="https://forms.zohopublic.com/vantravelbusiness/form/GeneralConsultationForm1/formperma/Gl1VjTnXkCl4EhOLa4aa-qY4OiRudcUQrBuB2ZI33UQ">General Consultation</a></li>
+              <li><a href="https://forms.zohopublic.com/vantravelbusiness/form/USImmigrationNaturalizationServiceRequest/formperma/99bwoPq_LYJwO_X1WeGIF6iAbF59FC333pl4ASzlyig">U.S. Immigration</a></li>
+              <li><a href="https://forms.zohopublic.com/vantravelbusiness/form/RoomReservationForm/formperma/zCO6LTWXSFzd3HOBgWI475uAviiwya-BzI5bF2zgOc8">Consultation Form</a></li>
+              <li><a href="https://forms.zohopublic.com/vantravelbusiness/form/Signup/formperma/FOK7jPre93gUl4Dsc5hfV_IkYtq5iQJHO43tK8J3Mu4">Affiliate Partner</a></li>
+            </ul>
+          </div>
         </div>
       </div>
       <!-- Decorative hero image — now fully visible -->
-      <div class="hero-image" aria-hidden="true" style="display:flex;align-items:center;justify-content:center;">
-        <img src="assets/images/planesunset.jpg" alt="plane sunset" style="width:520px;width:48vw;border-radius:14px;opacity:1;filter:none;box-shadow:0 20px 60px rgba(11,74,111,0.28);">
+      <div class="hero-image" aria-hidden="true" data-aos="fade-left" data-aos-duration="900" data-aos-delay="180" style="display:flex;align-items:center;justify-content:center;">
+        <img src="assets/images/planesunset.jpg" alt="plane sunset" style="width:520px;max-width:100%;border-radius:14px;opacity:1;filter:none;box-shadow:0 20px 60px rgba(11,74,111,0.28);">
       </div>
     </div>
   </section>
@@ -116,13 +131,13 @@ Files:
     <div class="container">
       <h2>Our principes</h2>
       <div class="grid-3">
-        <div class="card small"> <h4 style="color:#ff8a00;">Our Vision</h4>
+        <div class="card small" data-aos="fade-up" data-aos-delay="80"> <h4 style="color:#ff8a00;">Our Vision</h4>
           <p>To be the most trusted global travel partner. Enable smooth, safe, and affordable journeys for all.</p>
         </div>
-        <div class="card small"> <h4 style="color:#ff8a00;">Our Mission</h4>
+        <div class="card small" data-aos="fade-up" data-aos-delay="160"> <h4 style="color:#ff8a00;">Our Mission</h4>
           <p>Deliver end-to-end travel planning with care. Support international students from visa to arrival.</p>
         </div>
-        <div class="card small"> <h4 style="color:#ff8a00;">Our Values</h4>
+        <div class="card small" data-aos="fade-up" data-aos-delay="240"> <h4 style="color:#ff8a00;">Our Values</h4>
           <p>Integrity, empathy, and reliability through strong partnerships.</p>
         </div>
       </div>
@@ -133,7 +148,7 @@ Files:
     <div class="container">
       <h2><span>✈️</span> Our Services</h2>
       <div class="services-grid">
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="80">
           <div class="service-media" style="background-image:url('assets/images/accommodation.jpg');">
             <div class="service-image-caption">Accommodation</div>
             <div class="img-overlay"></div>
@@ -142,7 +157,7 @@ Files:
           <p>Short-term stays and long-term placements near campuses or offices.</p>
           <p>We help you find safe, affordable housing options tailored to your needs, whether for a few nights or several months.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="160">
           <div class="service-media" style="background-image:url('assets/images/closeup-shot-beautiful-young-ladies-using-laptop.jpg');">
             <div class="service-image-caption">Students</div>
             <div class="img-overlay"></div>
@@ -151,7 +166,7 @@ Files:
           <p>Discounted fares, extra baggage assistance, and pre-departure checklists.</p>
           <p>Our packages include guidance for student visas, travel insurance, and support for your first arrival abroad.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="240">
           <div class="service-media" style="background-image:url('assets/images/flight interior.jpg');">
             <div class="service-image-caption">Flights</div>
             <div class="img-overlay"></div>
@@ -160,7 +175,7 @@ Files:
           <p>Competitive fares, flexible options, and multi-city itineraries.</p>
           <p>We compare airlines and routes to get you the best deals, including flexible tickets and group rates.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="320">
           <div class="service-media" style="background-image:url('assets/images/aiport pick up.jpg');">
             <div class="service-image-caption">Transfers</div>
             <div class="img-overlay"></div>
@@ -169,7 +184,7 @@ Files:
           <p>Meet-and-greet services and reliable city transfers.</p>
           <p>Our drivers track your flight and greet you at arrivals, ensuring a smooth transition to your destination.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="400">
           <div class="service-media" style="background-image:url('assets/images/service-visa.jpg');">
             <div class="service-image-caption">Visa</div>
             <div class="img-overlay"></div>
@@ -178,7 +193,7 @@ Files:
           <p>Document checklists, timelines, and process navigation.</p>
           <p>We assist with paperwork, embassy appointments, and updates on changing travel regulations.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="480">
           <div class="service-media" style="background-image:url('assets/images/service-insurance.jpg');">
             <div class="service-image-caption">Insurance</div>
             <div class="img-overlay"></div>
@@ -187,16 +202,16 @@ Files:
           <p>Coverage recommendations for health, trips, and baggage.</p>
           <p>We recommend trusted providers and help you choose the right plan for your journey and budget.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="560">
           <div class="service-media" style="background-image:url('assets/images/student.jpg');">
-            <div class="service-image-caption">Insurance</div>
+            <div class="service-image-caption">Recruitment</div>
             <div class="img-overlay"></div>
           </div>
           <h4><span class="hicon">🛡️ </span>International Student Recruitment</h4>
           <p>We support students in their choice of educational institutions</p>
           <p>Helping them prepare admission documents and understand visa requirements.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="640">
           <div class="service-media" style="background-image:url('assets/images/service-corporate.jpg');">
             <div class="service-image-caption">Corporate</div>
             <div class="img-overlay"></div>
@@ -205,7 +220,7 @@ Files:
           <p>Custom itineraries and negotiated rates for teams and events.</p>
           <p>We organize travel for conferences, delegations, and company retreats, handling logistics from start to finish.</p>
         </div>
-        <div class="service-card animate__animated animate__rotateInY">
+        <div class="service-card animate__animated animate__rotateInY" data-aos="fade-up" data-aos-delay="720">
           <div class="service-media" style="background-image:url('assets/images/service-support.jpg');">
             <div class="service-image-caption">Support</div>
             <div class="img-overlay"></div>
@@ -217,6 +232,7 @@ Files:
       </div>
     </div>
   </section>
+  
   <!-- Allaccesstrip -->
   <section id="who" class="section allaccesstrip" data-aos="fade-up" data-aos-duration="900">
     <!-- background video (place file at assets/videos/allaccesstrip-bg.mp4) -->
@@ -232,7 +248,7 @@ Files:
         <div class="grid-1" style="gap:18px;margin-top:18px;align-items:flex-start;">
           <div>
             <div class="features-grid">
-              <div class="feature-card">
+              <div class="feature-card" data-aos="fade-up" data-aos-delay="120">
                 <h4><span class="hicon">💸</span>Booking with No Hidden Fees</h4>
                 <p>What you see is what you pay. We believe in total transparency, with no convenience fees or surprise taxes.</p>
               </div>
@@ -264,16 +280,189 @@ Files:
       </div>
     </div>
   </section>
+  <!-- Frequently Asked Questions -->
+  <section id="faq" class="section" data-aos="fade-up" data-aos-duration="900">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <p>Find answers to common questions about our services</p>
+
+      <div class="faq-list">
+        <details>
+          <summary><strong>About Van Travel Business LLC</strong></summary>
+          <div class="faq-body">
+          <h5>What is Van Travel Business LLC?</h5>
+          <p>Van Travel Business LLC is a U.S.-based travel and immigration services company specializing in visa consulting, international student recruitment, immigration assistance, and official document translation services.</p>
+          <h5>Where is Van Travel Business LLC located?</h5>
+          <p>Our headquarters is in Indianapolis, Indiana, USA. We also have offices in Kinshasa, DR Congo, and Cotonou, Benin.</p>
+          <h5>What services do you offer?</h5>
+          <p>We provide:
+          <br>
+          <ul>
+            <li>Visa consultation and processing for non-immigrant and immigrant visas</li>
+            <li>International student recruitment for universities in the USA and Canada</li>
+          <li>Permanent residency and immigration assistance</li>
+          <li>Official document translation services</li>
+          <li>Additional travel services, including airport transfers, travel insurance, and document legalization</li>
+        </ul>
+      </p>
+          </div>
+        </details>
+
+        <details>
+          <summary><strong>What services do you offer?</strong></summary>
+          <div class="faq-body">
+            <h5>Visa & Immigration Services</h5>
+            <p>        
+            <p>What types of visas do you assist with?
+            We provide assistance for both:
+            <br>
+            Non-immigrant visas (Student, Work, Business, and Visitor visas)
+            Immigrant visas (Permanent Residency, Family Sponsorship, and Skilled Worker Programs)</p>
+            <h5>How can I begin my visa application with Van Travel Business LLC?</h5>
+            <p>The process begins with the following steps:
+            <ul>
+              <li>Free Assessment – Complete a free assessment to determine your eligibility</li>
+              <li>Visa Application Consultation – Pay the consultation fee to receive an invitation</li>
+              <li>Consultation Session – Participate in a one-on-one consultation</li>
+              <li>Consultation Report & Quote – Receive a detailed report and service quote</li>
+              <li>Invoice Payment – Pay the invoice to proceed with the application</li>
+              <li>Service Process Kickoff Consultation – Participate in a kickoff consultation</li>
+              <li>Document Collection & Process Initiation – We assist in collecting required documents</li>
+              <li>Follow-Up & Updates – Continuous updates throughout your journey</li>
+            </ul>
+          </p>
+          <h5>How much does a visa consultation cost?</h5>
+          <p>The initial consultation fee is $150. Additional service fees vary based on the visa type and level of assistance required.</p>
+
+          <h5>Do you guarantee visa approval?</h5>
+          <p>No, We provide expert guidance to maximize your chances of approval, but the final decision is made by the embassy or immigration authorities.
+          </p>
+          <h5>What if my visa is refused?</h5>
+          <p>We analyze the refusal reasons and offer guidance for reapplying or exploring alternative options.</p>
+          </div>
+        </details>
+
+        
+        <details>
+          <summary><strong>International Student Recruitment</strong></summary>
+          <div class="faq-body">
+            <h5>Can you help me get admission to a university in the USA or Canada?</h5>
+          <p>Yes, we assist students with the entire admission process, including application guidance, securing an acceptance letter, and visa processing.</p>
+          <h5>Do you assist with scholarships?</h5>
+          <p>We provide information on available scholarship opportunities but do not directly offer scholarships.
+          </p>
+          <h5>What documents are required for university applications?</h5>
+          <p>Required documents vary by institution but typically include:
+          <ol>
+            <li>Academic transcripts</li>
+          <li>Passport</li>
+          <li>English proficiency test results (IELTS/TOEFL)</li>
+          <li>Statement of Purpose</li>
+          <li>Recommendation letters</li>
+          </ol>
+          <h5>How long does the admission process take?</h5>
+          <p>The process can take a few weeks to a few months, depending on the university and program.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><strong>Work Visa & Immigration Assistance</strong></summary>
+          <div class="faq-body">
+            <h5>Can you help me get admission to a university in the USA or Canada?</h5>
+          <p>Yes, we assist students with the entire admission process, including application guidance, securing an acceptance letter, and visa processing.</p>
+          <h5>Can you help me get a work visa?</h5>
+          <p>Yes, we assist with obtaining work visas, including opportunities in Luxembourg, Canada, and the USA.</p>
+          <h5>Do you help find jobs for applicants?</h5>
+          <p>We assist with resume and cover letter creation, job search strategies, and interview preparation, but we do not directly provide jobs.
+          </p>
+          <h5>Do you provide immigration services for permanent residency?</h5>
+          <p>Yes, we assist with permanent residency applications, including programs like:
+          <ul>
+            <li>Canada Express Entry</li>
+            <li>Family Sponsorship</li>
+            <li>Green Card applications for the USA</li>
+          </ul>
+          </p>
+          <h5>What are the costs for immigration services?</h5>
+          <p>Immigration service fees range from $3,500 to $10,000 or more, depending on the complexity of the case.</p>
+          </div>
+        </details>
+
+        <details>
+          <summary><strong>Document Translation & Other Services</strong></summary>
+          <div class="faq-body">
+            <h5>Do you provide official document translation?</h5>
+          <p>Yes, we offer certified translation services for visa applications, immigration, and academic documents.</p>
+          <h5>Do you offer travel-related services?</h5>
+          <p>Yes, we provide: <br>
+          <ul>
+              <li>Travel insurance</li>
+              <li>Accommodation assistance</li>
+              <li>Document legalization</li>
+              <li>Airport transfers</li> 
+          </ul>
+          </p>
+          </div>
+        </details>
+
+          <details>
+          <summary><strong>Interview Preparation Services</strong></summary>
+          <div class="faq-body">
+            <h5>Do you provide interview preparation?</h5>
+          <p>Yes, we offer interview preparation services with our former visa officers. <br>Our experts provide insights and guidance on how to present yourself confidently and increase your chances of success during your visa or immigration interview.
+          </p>
+          </div>
+        </details>
+
+        <details>
+          <summary><strong>Payments & Fees</strong></summary>
+          <div class="faq-body">
+            <h5>How can I make a payment?</h5>
+          <p>Payments can be made via: <br>
+          <ol>
+              <li>Credit/Debit Card</li>
+              <li>Bank Transfer</li>
+              <li>PayPal</li>
+              <li>Mobile money</li>
+          </ol>
+          </p>
+          <h5>Do you offer refunds?</h5>
+          <p>Service fees are non-refundable once the process has started. If you are not satisfied with our services, please contact us for support.</p>
+        </div>
+        </details>
+
+        <details>
+          <summary><strong>Contact & Support</strong></summary>
+          <div class="faq-body">
+            <h5>How can I contact Van Travel Business LLC?</h5>
+          <p>You can reach us via: <br>
+            <ul>
+              <li>Phone: +1 317-735-9002</li>
+              <li>WhatsApp: +1 (317) 495-0226</li>
+              <li>Email:</li>
+              <li>Email: visacenter@vantravelbusiness.com</li>
+              <li>Website: www.vantravelbusiness.com</li>
+              <li>Office Address: 55 Monument Circle, Indianapolis, Indiana 46204</li>
+            </ul>
+          </p>
+          <h5>What are your working hours? </h5>
+          <p>Our team is available Monday to Friday, from 12 PM Eastern Time.</p
+        </div>
+        </details>
+      </div>
+    </div>
+  </section>
+  
   <!-- Blog -->
   <section id="blog" class="section pale" data-aos="fade-up" data-aos-duration="900">
     <div class="container">
       <h2>Latest from our Blog</h2>
-      <div class="blog-grid">
+    <div class="blog-grid">
         <?php if (count($posts) === 0): ?>
           <p>No posts yet. Add posts with admin_create.php</p>
         <?php endif; ?>
-        <?php foreach ($posts as $post): ?>
-          <article class="post-card">
+        <?php foreach ($posts as $idx => $post): ?>
+          <article class="post-card" data-aos="fade-up" data-aos-delay="<?php echo 80 + ($idx * 80); ?>">
             <a href="post.php?slug=<?php echo urlencode($post['slug']); ?>">
               <div class="post-image"><img src="assets/images/<?php echo htmlspecialchars($post['image'] ?: 'placeholder.jpg'); ?>" alt=""></div>
               <div class="post-body">
@@ -283,7 +472,7 @@ Files:
               </div>
             </a>
           </article>
-        <?php endforeach; ?>
+        <?php endforeach; ?> 
       </div>
       <p class="mt-4"><a class="btn" href="blog.php">View all posts</a></p>
     </div>
